@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>微加速 VPN — 使用帮助</title>
+<style>
+  :root{--text:#1d1d1f;--muted:#6e6e73;--line:#d2d2d7;--bg:#fff;--accent:#0071e3}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display",Helvetica,Arial,sans-serif;line-height:1.55}
+  .topbar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.88);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(210,210,215,.7)}
+  .topbar-inner{max-width:980px;margin:0 auto;padding:14px 20px;display:flex;justify-content:flex-end;align-items:center}
+  .lang-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font-size:13px;color:var(--text);cursor:pointer}
+  .lang-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .page{max-width:980px;margin:0 auto;padding:22px 20px 56px}
+  .title{font-size:38px;line-height:1.1;font-weight:600;letter-spacing:-.02em;text-align:center;margin:26px 0 24px}
+  .panel{border-top:1px solid var(--line);padding:20px 0}
+  .section-title{font-size:22px;font-weight:600;letter-spacing:-.01em;margin:0 0 10px}
+  .sub-title{font-size:18px;font-weight:600;margin:16px 0 8px}
+  .para{margin:0 0 12px;font-size:17px;color:var(--text)}
+  .list{margin:10px 0 0 20px;padding:0;font-size:17px}
+  .list li{margin:0 0 10px}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  strong{font-weight:600}
+  .is-hidden{display:none}
+  @media (max-width:640px){
+    .title{font-size:30px}
+    .section-title{font-size:20px}
+    .sub-title{font-size:17px}
+    .para,.list{font-size:16px}
+    .page{padding:16px 16px 48px}
+    .topbar-inner{padding:12px 16px}
+  }
+</style>
+
+</head>
+<body>
+<div class="topbar"><div class="topbar-inner"><button class="lang-btn" id="toggle" type="button">中文 / EN</button></div></div>
+<div class="page">
+  <div id="enPage" class="is-hidden">
+    <div class="title">WeCDN VPN Features</div>
+
+    <div class="panel">
+      <p class="para">WeCDN VPN protects your network connection through an encrypted tunnel, so you can browse safely on untrusted networks such as public Wi-Fi, hotels, and airports, and help prevent your data from being intercepted or altered.</p>
+
+      <div class="sub-title">1. Encrypted Network Protection</div>
+      <p class="para">WeCDN VPN servers cover more than 40 countries and regions worldwide. No matter where you are, your network traffic is transmitted with encryption, helping defend against man-in-the-middle attacks and traffic monitoring while protecting your browsing privacy.</p>
+
+      <div class="sub-title">2. Fast and Stable Network Experience</div>
+      <p class="para">High-quality global node resources deliver a fast, stable, and low-latency connection for everyday online activities such as streaming video, gaming, and music.</p>
+
+      <div class="sub-title">3. Privacy and Security Protection</div>
+      <p class="para">AES-256 encryption is used to protect your network data and provide reliable security for your online activities, so you can use the internet with greater peace of mind.</p>
+    </div>
+
+    <div class="panel">
+      <div class="section-title">How to Use</div>
+      <ol class="list">
+        <li>Open WeCDN VPN, register with your email address, and sign in.</li>
+        <li>On the home screen, tap the “Servers” button to open the server list. WeCDN VPN supports <strong>automatic node matching</strong>—tap a country to automatically select a suitable server. If you want a specific route, tap the button on the right of the country and choose a server by city.</li>
+        <li>To switch servers, disconnect the current connection first, then select the server you want to connect to.</li>
+        <li>The server list has two tabs: “All” and “Favorites”. Tap the star next to a server to favorite a route; tap again to remove it. Favorited routes appear in the “Favorites” list.</li>
+        <li>On the home screen, you can set the network protocol to Automatic, TCP, or UDP. We recommend keeping the default “Automatic” mode.</li>
+        <li>You can enable the “Routing” feature to set the VPN access mode. Full routing mode is used by default.</li>
+        <li>At the bottom of the home screen, use navigation such as “Home” and “Me”. On the “Me” page, you can view account information, help, settings, and more.</li>
+        <li>Settings include features such as auto-reconnect, protocol, and Network Lock.</li>
+      </ol>
+    </div>
+
+    <div class="panel">
+      <div class="section-title">How to Choose a Connection Mode?</div>
+      <p class="para">WeCDN VPN supports the following connection modes:</p>
+      <ul class="list">
+        <li>Automatic mode (recommended, default)</li>
+        <li>Speed mode (UDP protocol)</li>
+        <li>Compatibility mode (TCP protocol)</li>
+      </ul>
+      <p class="para">By default, we recommend using <strong>Automatic mode</strong>.</p>
+      <p class="para">For real-time competitive gaming, we recommend prioritizing <strong>Speed mode (UDP)</strong>. If Speed mode cannot connect, switch to Automatic mode or Compatibility mode.</p>
+    </div>
+
+    <div class="panel">
+      <div class="section-title">Important Notes When Using WeCDN VPN</div>
+      <p class="para">You generally do not need to worry when using the VPN normally, but please do not engage in the following:</p>
+      <ol class="list">
+        <li>Abusing network resources, such as unauthorized BitTorrent downloads, infringement, malicious bandwidth consumption, malicious registration, spam posting, and similar activities.</li>
+        <li>Attacking or scanning other people’s computers or servers.</li>
+        <li>Engaging in any activity that violates the laws and regulations of your region.</li>
+      </ol>
+      <p class="para">To help protect network security, we may restrict high-risk ports such as SMTP and FTP to prevent abuse. Thank you for your understanding.</p>
+    </div>
+
+    <div class="panel">
+      <div class="section-title">Network Lock (Kill Switch)</div>
+      <p class="para">When “Network Lock” is enabled, if your device unexpectedly disconnects from the VPN server, it will not automatically fall back to the local network connection.</p>
+      <p class="para">In that case, the device will be unable to access the internet until you manually disconnect the VPN and restore normal network access, helping effectively prevent your real IP address from being exposed.</p>
+      <p class="para">Because network environments are complex, even stable servers may occasionally experience connection interruptions. “Network Lock” can block data from entering or leaving the device during connection anomalies, further protecting your network privacy.</p>
+    </div>
+
+    <div class="panel">
+      <div class="section-title">Simultaneous Connections</div>
+      <div class="sub-title">What are “simultaneous connections”?</div>
+      <p class="para">Simultaneous connections refer to the number of devices that can connect to the VPN at the same time under one WeCDN VPN account.</p>
+      <p class="para">For example, if you have two phones, one computer, and one iPad, you can sign in and connect on all of them at the same time as long as the number of devices does not exceed the simultaneous connection limit allowed for your account.</p>
+      <p class="para">You may install and sign in to WeCDN VPN on multiple devices and use them simultaneously within the allowed connection limit.</p>
+    </div>
+  </div>
+
+  <div id="cnPage">
+    <div class="title">微加速 VPN 功能</div>
+
+    <div class="panel">
+      <p class="para">微加速 VPN 通过加密隧道保护您的网络连接，让您在公共 Wi-Fi、酒店、机场等不可信网络环境中安全上网，防止数据被窃听或篡改。</p>
+
+      <div class="sub-title">1. 加密保护网络连接</div>
+      <p class="para">微加速 VPN 的服务器覆盖全球 40 多个国家和地区。无论身在何处，您的网络流量都经过加密传输，有效防止中间人攻击和流量监听，保护您的浏览隐私。</p>
+
+      <div class="sub-title">2. 高速稳定的网络体验</div>
+      <p class="para">优质的全球节点资源，为在线视频、游戏、音乐等日常网络活动提供高速、稳定、低延迟的连接体验。</p>
+
+      <div class="sub-title">3. 保护隐私与安全</div>
+      <p class="para">采用 AES-256 加密技术保护您的网络数据，为您的在线活动提供可靠的安全保障，让您安心使用互联网。</p>
+    </div>
+
+    <div class="panel">
+      <div class="section-title">使用步骤</div>
+      <ol class="list">
+        <li>打开 微加速 VPN，使用邮箱注册并登录。</li>
+        <li>在首页点击“服务器”按钮进入服务器列表。微加速 VPN 支持<strong>自动匹配节点</strong>功能，点击所需国家即可自动选择合适的服务器；如需指定线路，可点击国家右侧按钮，根据城市选择服务器。</li>
+        <li>如需切换服务器，请先断开当前连接，再重新选择需要连接的服务器。</li>
+        <li>服务器列表分为“全部”和“收藏”两栏。点击服务器前方的星标即可收藏线路，再次点击即可取消收藏，收藏的线路将显示在“收藏”列表中。</li>
+        <li>首页可设置网络协议，包括：自动、TCP 协议、UDP 协议。建议使用默认的“自动”模式。</li>
+        <li>可开启“路由”功能，设置 VPN 的访问模式，默认采用全路由模式。</li>
+        <li>首页底部提供“主页”和“我的”等页面导航。进入“我的”页面可查看账户信息、使用帮助、设置等内容。</li>
+        <li>设置中包含自动重连、协议、网络锁等功能。</li>
+      </ol>
+    </div>
+
+    <div class="panel">
+      <div class="section-title">如何选择上网模式？</div>
+      <p class="para">微加速 VPN 支持以下几种连接模式：</p>
+      <ul class="list">
+        <li>自动模式（推荐，默认）</li>
+        <li>极速模式（UDP 协议）</li>
+        <li>兼容模式（TCP 协议）</li>
+      </ul>
+      <p class="para">默认建议使用<strong>自动模式</strong>。</p>
+      <p class="para">如果需要进行实时对战游戏，建议优先选择<strong>极速模式（UDP）</strong>；如果极速模式无法连接，可切换至自动模式或兼容模式。</p>
+    </div>
+
+    <div class="panel">
+      <div class="section-title">使用 微加速 VPN 注意事项</div>
+      <p class="para">正常使用 VPN 时无需担心任何问题，但请勿进行以下行为：</p>
+      <ol class="list">
+        <li>滥用网络资源，例如违规 BT 下载、侵权、恶意占用带宽、恶意注册、垃圾发帖等。</li>
+        <li>攻击或扫描他人的计算机或服务器。</li>
+        <li>从事任何违反您所在地区法律法规的行为。</li>
+      </ol>
+      <p class="para">为了保障网络安全，我们可能会对 SMTP、FTP 等高风险端口进行限制，以防止滥用行为，敬请理解。</p>
+    </div>
+
+    <div class="panel">
+      <div class="section-title">网络锁（Kill Switch）</div>
+      <p class="para">开启“网络锁”后，即使设备与 VPN 服务器意外断开连接，也不会自动恢复本地网络连接。</p>
+      <p class="para">此时设备将无法访问互联网，直到手动断开 VPN 后才会恢复正常网络，从而有效避免真实 IP 地址泄露。</p>
+      <p class="para">由于网络环境复杂，即使稳定的服务器也可能偶尔发生连接中断。“网络锁”能够在连接异常时阻止数据进入或离开设备，进一步保护您的网络隐私。</p>
+    </div>
+
+    <div class="panel">
+      <div class="section-title">同时连接数</div>
+      <div class="sub-title">什么是“同时连接数”？</div>
+      <p class="para">同时连接数是指同一个 微加速 VPN 账户可同时连接 VPN 的设备数量。</p>
+      <p class="para">例如，您拥有两部手机、一台电脑和一台 iPad，只要设备数量未超过账户允许的同时连接数，即可同时登录并连接使用。</p>
+      <p class="para">您可以在多个设备上安装并登录 微加速 VPN，并在允许的连接数量范围内同时使用。</p>
+    </div>
+  </div>
+</div>
+<script>
+(function () {
+  var LANG_KEY = 'wecdn_lang';
+  var toggle = document.getElementById('toggle');
+  var enPage = document.getElementById('enPage');
+  var cnPage = document.getElementById('cnPage');
+
+  function normalizeLang(value) {
+    return value === 'en' ? 'en' : 'zh';
+  }
+
+  function readLang() {
+    var params = new URLSearchParams(window.location.search || '');
+    var fromQuery = params.get('lang');
+    if (fromQuery === 'zh' || fromQuery === 'en') return fromQuery;
+    var saved = localStorage.getItem(LANG_KEY);
+    if (saved === 'zh' || saved === 'en') return saved;
+    return 'zh';
+  }
+
+  function applyLang(lang) {
+    lang = normalizeLang(lang);
+    localStorage.setItem(LANG_KEY, lang);
+    var isEn = lang === 'en';
+    enPage.classList.toggle('is-hidden', !isEn);
+    cnPage.classList.toggle('is-hidden', isEn);
+    document.title = isEn ? 'WeCDN VPN — Support' : '微加速 VPN — 使用帮助';
+    document.documentElement.lang = isEn ? 'en' : 'zh-CN';
+    toggle.textContent = isEn ? 'EN / 中文' : '中文 / EN';
+  }
+
+  applyLang(readLang());
+
+  toggle.addEventListener('click', function () {
+    var next = localStorage.getItem(LANG_KEY) === 'en' ? 'zh' : 'en';
+    applyLang(next);
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+/* 移动端侧边以及导航栏样式 */
+.header {
+  width: 100%;
+  position: fixed;
+  z-index: 999;
+  top: 0;
+  height: 44px;
+  background-color: #fff;
+  font-size: 0.44rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(190, 190, 190, 0.2);
+  clip-path: inset(0 0 -20px 0);
+}
+
+.pc-header {
+  height: 44px;
+}
+
+.pc-header .navbar-logo {
+    display: block;
+    width: 79px;
+    height: 23px;
+    background-repeat: no-repeat;
+    background-image: url(../img/login_icon_logo@2x.png);
+    background-size: 79px, 23px;
+}
+
+.pc-header .left-menu {
+  cursor: pointer;
+}
+
+.header .menu-icon {
+  width: 22px;
+  height: 22px;
+  margin: 11px;
+}
+
+.header .flex-center {
+  display: flex;
+  align-items: center;
+}
+
+.header .flex-center img {
+  width: 22px;
+  height: 22px;
+  margin: 11px;
+}
+
+.drawer-menu {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1001;
+}
+
+.drawer-menu .mask {
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  transition: opacity 0.4s;
+  background-color: rgba(33, 33, 33, 0.6);
+  position: relative;
+}
+
+.drawer-menu .mask .menu {
+  position: absolute;
+  right: 0;
+  opacity: 1;
+  padding-top: 44px;
+  width: 60%;
+  height: 100%;
+  background-color: #fff;
+  overflow: auto;
+  box-sizing: border-box;
+}
+
+.drawer-menu .mask .pc-menu {
+  padding-top: 44px;
+}
+
+.drawer-menu .mask .menu ul {
+  font-size: 0.28rem;
+  list-style-type: none;
+  padding: 0;
+}
+
+.drawer-menu .mask .menu ul li {
+  position: relative;
+  color: #333;
+  padding: 0.4rem 0 0.4rem 0.4rem;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.drawer-menu .mask .pc-menu ul li {
+  padding: 1.8rem 0 1.8rem 1.6rem;
+  font-weight: 300;
+  font-size: 1.4rem;
+}
+
+.drawer-menu .mask .menu ul li a {
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+  color: #333;
+}
+
+.drawer-menu .mask .menu ul li .svg {
+  margin-right: 0.2rem;
+  width: 0.32rem;
+  height: 0.32rem;
+  vertical-align: bottom;
+}
+
+.drawer-menu .mask .pc-menu ul li .svg {
+  margin-right: 1rem;
+  width: 1.6rem;
+  height: 2rem;
+  vertical-align: bottom;
+}
+
+.drawer-menu .mask .menu ul li:active {
+  background-color: #ccc;
+}
+
+.drawer-menu .mask .menu.show-animation {
+  animation: menu-in 0.4s forwards;
+}
+
+.drawer-menu .mask .menu.hide-animation {
+  animation: menu-out 0.4s forwards;
+}
+
+.drawer-menu .mask .left-menu-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 40%;
+  height: 100%;
+}
+
+.drawer-menu .mask.show-animation {
+  opacity: 1;
+}
+
+.drawer-menu .mask.hide-animation {
+  opacity: 0;
+}
+
+body.wecdn-drawer-open {
+  overflow: hidden;
+}
+
+.drawer-menu .link-box {
+  position: absolute;
+  display: block;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.service .svg {
+  height: 0.94rem;
+  width: 0.94rem;
+}
+
+@keyframes menu-in {
+  from {
+      transform: translate(100%);
+  }
+
+  to {
+      transform: translate(0%);
+  }
+}
+
+@keyframes menu-out {
+  from {
+      transform: translate(0%);
+  }
+
+  to {
+      transform: translate(100%);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .pc-header {
+      display: none;
+  }
+
+  .drawer-menu {
+      display: none!important;
+  }
+
+  
+}
+
+@media screen and (max-width: 767px) {
+    
+
+    #j-global-top-navbar {
+      display: none;
+    }
+
+    #page-header .navbar {
+        height: unset!important;
+        min-height: unset;
+    }
+
+    .navbar-header {
+        display: none;
+    }
+
+    
+
+    
+}

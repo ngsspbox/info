@@ -1,0 +1,548 @@
+a.btn:hover {
+    opacity: 0.75;
+}
+
+#banner {
+    position:relative;
+}
+
+.banner-div {
+    height: 667px;
+    position: relative;
+    background: linear-gradient(133deg,rgba(67,105,172,1) 0%,rgba(50,71,122,1) 100%);
+}
+
+.purchase-div .btn {
+    min-width: 238px;
+    height: 54px;
+    margin-bottom: 93px;
+    padding: 0;
+    line-height: 54px;
+    background: #388fff;
+    border-radius: 6px;
+    font-size: 1.8rem;
+    color: #FFFFFF;
+}
+
+.purchase-div .btn:hover {
+    opacity: 1;
+    background: #89CFFE;
+}
+
+.purchase-div .black-btn {
+    width: max-content;
+    height: 52px;
+    margin-bottom: 16px;
+    padding: 0 20px;
+    line-height: 52px;
+    background: rgba(255, 255, 255, 0);
+    border-radius: 6px;
+    font-size: 2rem;
+    color: #FFFFFF;
+    border: 1px solid #FFFFFF;
+    opacity: 1;
+}
+
+.purchase-div .black-btn:hover {
+    opacity: 1;
+    background: #FFFFFF;
+    border: 1px solid #3b5894;
+    color: #3b5894;
+}
+
+.banner-desc {
+    margin-top: 226px;
+    padding-left: 0;
+}
+
+.banner-title1-text {
+    font-size: 34px;
+    font-weight: bold;
+    color: rgba(255,255,255,1);
+    line-height: 48px;
+}
+
+.banner-title2-text {
+    font-size: 26px;
+    line-height: 37px;
+    color: rgba(255,255,255,1);
+    margin-top: 14px;
+    display: inline-block;
+}
+
+.purchase-div {
+    margin-top: 50px;
+}
+
+.purchase-div .refund-desc {
+    font-size: 14px;
+    text-shadow: none;
+    color: #fff;
+}
+
+.banner-img {
+    width: 600px;
+    margin-top: 150px;
+}
+
+.home-body-title {
+    display: block;
+    font-weight: bold;
+    font-size: 4.6rem;
+    color: #333333;
+    text-align: center;
+}
+
+.home-body-title {
+    margin-bottom: 60px;
+}
+
+.container-div {
+    padding: 120px 0 90px;
+}
+
+.why-wecdn-item {
+    width: calc((100% - 30px) / 3);
+    min-height: 488px;
+    background: #FFFFFF;
+    border-radius: 4px;
+    text-align: center;
+    padding: 40px 10px 30px;
+}
+
+.why-wecdn-item:hover {
+    box-shadow:0px 15px 20px rgba(0,0,0,0.06);
+    z-index: 1;
+}
+
+.why-wecdn-item img {
+    width: 130px;
+    height: 130px;
+}
+
+.why-wecdn-item h2 {
+    font-size: 2.4rem;
+    color: #333333;
+    font-weight: bold;
+    width: 280px;
+    margin: 30px auto;
+}
+
+.why-wecdn-item hr {
+    width: 70px;
+    height: 4px;
+    background: rgba(56,143,255,1);
+    opacity: 1;
+    border-radius: 5px;
+}
+
+.why-wecdn-item p {
+    font-size: 1.6rem;
+    color: rgba(102,102,102,1);
+    padding-left: 50px;
+    padding-right: 50px;
+    line-height: 28px;
+    text-align: left;
+}
+
+.why-wecdn-bottom {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.why-wecdn-bottom a {
+    height: 56px;
+    font-size: 1.8rem;
+    font-weight: bold;
+    padding: 0 30px;
+    line-height: 56px;
+}
+
+.best-wecdn-item {
+    display: flex;
+    align-items: center;
+}
+
+.best-wecdn-item-margin {
+    margin: 120px auto;
+}
+
+.best-wecdn-item h2 {
+    font-size: 2.8rem;
+    margin-top: 0;
+    font-weight: bold;
+    line-height: 34px;
+    color: rgba(51,51,51,1);
+}
+
+.best-wecdn-item p {
+    margin: 30px 0;
+    font-size: 1.6rem;
+    color: rgba(102,102,102,1);
+    text-align: left;
+    line-height: 28px;
+    max-width: 480px;
+}
+
+.key-advantage-part .container-div {
+    padding: 100px 0 50px;
+}
+
+.key-advantage-part .home-body-title {
+    margin-bottom: 100px;
+}
+
+.key-advantage-part a.btn {
+    font-size: 1.8rem;
+    font-weight: bold;
+    padding: 0 26px;
+    height: 50px;
+    line-height: 50px;
+}
+
+.best-wecdn-item img.protect-img {
+    width: 430px;
+    height: auto;
+    margin: auto;
+}
+
+.best-wecdn-item img.free-img {
+    width: 600px;
+    height: auto;
+    margin: auto;
+}
+
+.best-wecdn-item img.support-img {
+    width: 500px;
+    height: auto;
+    margin: auto;
+}
+
+.contact-us {
+    height: 380px;
+    background: rgba(55, 69, 101, 1);
+}
+
+.contact-us-bg {
+    height: 100%;
+    background-image: url(../img/bg_customize@2x.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position-x: right;
+}
+
+.contact-us h2 {
+    font-weight: bold;
+    font-size: 4.6rem;
+    color: rgba(255,255,255,1);
+    margin-top: 0;
+}
+
+.contact-us p {
+    width: 700px;
+    margin: 40px auto;
+    font-size: 1.6rem;
+    color: #FFFFFF;
+    min-height: 76px;
+}
+
+a.btn {
+    background: rgba(56,143,255,1);
+
+    border-radius: 31px;
+}
+a.btn.with-shadow{
+    box-shadow: 0px 3px 6px rgba(56,143,255,1);
+}
+
+.contact-us .customize-service {
+    padding: 60px 0 0 0;
+    text-align: center;
+}
+
+/* Info module */
+
+.clear::after {
+    content: " ";
+    clear: both;
+    display: block;
+    height: 0;
+    overflow: hidden;
+    visibility: hidden;
+}
+
+@media (min-width: 1920px) {
+    .banner-img {
+        width: 600px;
+        height: auto;
+    }
+}
+
+@media (max-width: 1699px) {
+    .banner-img {
+        width: 600px;
+        height: auto;
+    }
+}
+
+@media (max-width: 1199px) {
+    .banner-img{
+        width: 480px;
+        height: auto;
+        margin-top: 200px;
+    }
+
+    
+
+    
+
+    
+}
+
+@media (max-width: 991px) {
+
+    .carousel-caption h1 {
+        font-size: 4rem;
+    }
+
+    .why-wecdn-item {
+        min-height: 420px;
+    }
+
+    .best-wecdn-item h2 {
+        font-size: 3rem;
+    }
+
+    .best-wecdn-item p {
+        margin: 15px auto;
+    }
+
+    .best-wecdn-item-margin {
+        margin: 30px auto;
+    }
+
+    
+
+    
+
+    
+
+    .banner-img {
+        display: none;
+    }
+    .why-wecdn-item h2 {
+        width: auto;
+    }
+    
+    
+
+    
+
+    
+
+    .banner-div {
+        height:773px;
+    }
+
+    
+
+    
+}
+
+@media (max-width: 767px) {
+
+    .banner-div {
+        height: 700px;
+    }
+
+    
+
+    .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .carousel-caption {
+        left: 1%;
+        right: 1%;
+        top: 408px;
+    }
+
+    
+
+    .carousel-caption p {
+        font-size: 3rem;
+    }
+
+    .carousel-caption h1 {
+        font-size: 4rem;
+    }
+
+    .carousel-caption img {
+        width: 30px;
+        height: 30px;
+        margin: 0 10px;
+    }
+
+    .container-div {
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    .home-body-title {
+        font-size: 2.5rem;
+        margin-bottom: 30px;
+    }
+
+    
+
+    
+
+    
+
+    .why-wecdn-item {
+        width: 80%;
+        margin: 0 auto 100px auto;
+    }
+
+    .why-wecdn-bottom {
+        margin-top: 0
+    }
+
+    .why-wecdn-item:first-child {
+        margin-top: 70px;
+    }
+
+    .why-wecdn-item:last-child {
+        margin-bottom: 30px;
+    }
+
+    .best-wecdn-item {
+        text-align: center;
+        width: 95%;
+        margin: auto;
+    }
+
+    .best-wecdn-item h2 {
+        font-size: 2.5rem;
+    }
+
+    .key-advantage-part .home-body-title {
+        margin-bottom: 0;
+    }
+
+    .best-wecdn-item img.img-responsive {
+        margin: 100px auto 40px;
+    }
+
+    .contact-us .row {
+        width: 90%;
+        margin: auto;
+    }
+
+    .contact-us h2 {
+        font-size: 3rem;
+    }
+
+    .contact-us p {
+        width: 90%;
+    }
+
+    .contact-us .contact-us-bg .customize-service {
+        padding: 60px 0;
+    }
+
+    .main .container-div {
+        padding: 50px 10px;
+    }
+
+    
+
+    
+
+    .best-wecdn-item {
+        display: block;
+    }
+
+    
+
+    
+
+    
+
+    .banner-img {
+        width: 80%;
+        height: unset;
+    }
+
+    
+
+    
+
+    
+
+    .refund-desc {
+        margin-bottom: 40px;
+    }
+
+    
+
+    
+    
+
+    
+
+    
+
+    .why-wecdn-item p {
+        padding: 0 10px;
+    }
+
+    
+
+    
+}
+
+@media (max-width: 450px) {
+
+    .banner-div {
+        height: 700px;
+    }
+
+    
+
+    .banner-desc {
+        margin-top: 160px;
+    }
+
+    .carousel-caption {
+        left: 1%;
+        right: 1%;
+        top: 320px;
+    }
+
+    .carousel-caption .btn {
+        margin-bottom: 20px;
+    }
+
+    
+
+    
+
+    .why-wecdn-item {
+        padding-top: 50px;
+    }
+
+    .customize-service {
+        padding: 10px 0 0 0;
+    }
+    
+    .contact-us {
+        min-height: 400px;
+    }
+    
+
+    
+
+    
+}

@@ -1,0 +1,166 @@
+/* PC + Mobile language switcher */
+.wecdn-lang-switch {
+  display: flex;
+  align-items: center;
+  margin-left: 8px;
+}
+
+.wecdn-lang-switch select {
+  appearance: none;
+  -webkit-appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M6.5 9.5L12 15l5.5-5.5' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 8px center;
+  color: #fff;
+  font-size: 14px;
+  line-height: 1.2;
+  padding: 6px 28px 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  outline: none;
+  min-width: 108px;
+}
+
+.wecdn-lang-switch select option {
+  color: #333;
+  background: #fff;
+}
+
+/* Drawer: custom dropdown (avoids native select misposition in transformed panels) */
+.wecdn-lang-item {
+  display: block;
+  padding: 12px 16px;
+}
+
+.wecdn-lang-dropdown {
+  position: relative;
+  width: 100%;
+}
+
+.wecdn-lang-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  box-sizing: border-box;
+  appearance: none;
+  -webkit-appearance: none;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M6.5 9.5L12 15l5.5-5.5' stroke='%23333333' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 10px center;
+  color: #333;
+  font-size: 14px;
+  line-height: 1.2;
+  padding: 8px 28px 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  outline: none;
+  text-align: left;
+}
+
+.wecdn-lang-dropdown.is-open .wecdn-lang-trigger {
+  border-color: #388fff;
+}
+
+.wecdn-lang-panel {
+  display: none;
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 4px 0;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.wecdn-lang-dropdown.is-open .wecdn-lang-panel {
+  display: block;
+}
+
+.wecdn-lang-panel [data-wecdn-lang-value] {
+  padding: 10px 12px;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  line-height: 1.3;
+}
+
+.wecdn-lang-panel [data-wecdn-lang-value]:hover,
+.wecdn-lang-panel [data-wecdn-lang-value].is-active {
+  background: #f2f8ff;
+  color: #388fff;
+}
+
+/* Override drawer menu li styles for nested options */
+.drawer-menu .mask .menu ul li.wecdn-lang-item {
+  padding: 1.2rem 1.6rem;
+}
+
+.drawer-menu .mask .menu .wecdn-lang-panel {
+  margin: 8px 0 0;
+  padding: 4px 0;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  list-style: none;
+  background: #fff;
+}
+
+.drawer-menu .mask .menu .wecdn-lang-panel li {
+  padding: 10px 12px !important;
+  border-bottom: none !important;
+  font-weight: 400 !important;
+  font-size: 14px !important;
+  color: #333;
+}
+
+.drawer-menu .mask .menu .wecdn-lang-panel li:active {
+  background-color: #f2f8ff;
+}
+
+.drawer-menu .mask .menu ul li.wecdn-lang-item:active {
+  background-color: transparent;
+}
+
+/* Light navbar (after scroll, or always on download) */
+#j-global-top-navbar.navbar-custom-light .wecdn-lang-switch select {
+  border-color: rgba(0, 0, 0, 0.18);
+  color: #333;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M6.5 9.5L12 15l5.5-5.5' stroke='%23333333' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+/* Footer: links left, brand/store right */
+.footer-main-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 24px 40px;
+}
+
+.footer-main-left {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 48px;
+}
+
+.footer-main-right {
+  flex: 0 1 auto;
+  margin-left: auto;
+}
+
+.footer-col .list-group {
+  margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+  .wecdn-lang-switch {
+    margin: 8px 16px 16px;
+  }
+
+  .footer-main-row {
+    flex-direction: column;
+  }
+
+  .footer-main-right {
+    margin-left: 0;
+    width: 100%;
+  }
+}

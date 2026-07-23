@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Download VPN for Android / iOS! | WeCDN VPN</title>
+    <meta name="keywords" content="Mobile VPN,WeCDN VPN,VPN download,IP proxy,Android VPN,iOS VPN" />
+    <meta name="description" content="VPN apps for iOS and Android. One-click download, easy install — choose the country or region you want to connect to." />
+    <link href="../../media/favicon_fly.ico" rel="shortcut icon" />
+    <link href="../../css/fvwebapp-fly.merged.css" rel="stylesheet" type="text/css">
+    <link href="../../css/fvwebapp-fly-Download.css" rel="stylesheet" type="text/css">
+    <link href="../../css/lang-switcher.css" rel="stylesheet" type="text/css" />
+    <script src="../../js/jquery-3.6.0.min.js"></script>
+    <script src="../../js/iconfont42b6.js"></script>
+</head>
+
+<body data-page-template-path="Page/Download">
+    <div id="app">
+        <div id="j-global-top-navbar" class="navbar navbar-default download-dropdown">
+            <div class="top-navbar-container-center">
+                <div class="navbar-header">
+                    <a class="navbar-brand" href="./index.html"><span class="navbar-logo"></span></a>
+                    <a class="navbar-toggle" data-toggle="" href="#j-global-top-nav-menu">
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </a>
+                </div>
+                <div id="j-global-top-nav-menu" class="navbar-collapse collapse">
+                    <ul class="nav navbar-nav navbar-right">
+                        <li class="close-line"><span class="close-icon"></span></li>
+                        <li id="head-menu-Page-Download"><a class="menu-item-a" href="./download.html">VPN Apps</a></li>
+                        <li id="head-menu-Help"><a class="menu-item-a" href="../cn/vpn_support.html">Help</a></li>
+                        <li id="head-menu-Language" class="wecdn-lang-switch">
+                            <select data-wecdn-lang aria-label="Change language">
+                                <option value="zh">简体中文</option>
+                                <option value="en">English</option>
+                            </select>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="header pc-header">
+            <div class="svg right-login flex-center"></div>
+            <a class="navbar-brand" href="./index.html"><span class="navbar-logo"></span></a>
+            <div class="svg left-menu flex-center">
+                <img class="menu-icon" src="../../img/more.svg" alt="menu" />
+            </div>
+        </div>
+
+        <div class="drawer-menu">
+            <div class="mask">
+                <div class="menu pc-menu">
+                    <ul>
+                        <li>
+                            <a href="./index.html"><img class="svg" src="../../img/menu_home.svg" alt="">Home<span
+                                    class="link-box"></span></a>
+                        </li>
+                        <li class="download">
+                            <a href="./download.html"><img class="svg" src="../../img/download.svg" alt="">VPN Apps<span
+                                    class="link-box"></span></a>
+                        </li>
+                        <li class="help">
+                            <a href="../cn/vpn_support.html"><img class="svg" src="../../img/help.svg" alt="">Help<span
+                                    class="link-box"></span></a>
+                        </li>
+                        <li class="wecdn-lang-item">
+                            <div class="wecdn-lang-dropdown" data-wecdn-lang-dropdown>
+                                <button type="button" class="wecdn-lang-trigger" aria-label="Change language" aria-expanded="false">
+                                    <span class="wecdn-lang-label">English</span>
+                                </button>
+                                <ul class="wecdn-lang-panel" role="listbox" hidden>
+                                    <li role="option" data-wecdn-lang-value="zh">简体中文</li>
+                                    <li role="option" data-wecdn-lang-value="en">English</li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="left-menu-overlay"></div>
+            </div>
+        </div>
+
+        <style>
+            .download-img-box { height: auto; }
+            @media (max-width: 767px) {
+                html, body {
+                    width: 100%;
+                    max-width: 100%;
+                    overflow-x: hidden;
+                    overscroll-behavior-x: none;
+                }
+                #app {
+                    width: 100%;
+                    max-width: 100%;
+                    overflow-x: hidden;
+                    position: relative;
+                }
+                .header.pc-header {
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    right: 0;
+                    width: 100%;
+                    max-width: 100%;
+                    z-index: 1000;
+                }
+                .carousel-inner { height: 900px; }
+                .main .row,
+                .main .feature-item,
+                .download-dropdown .row,
+                .footer .row {
+                    margin-left: 0;
+                    margin-right: 0;
+                    max-width: 100%;
+                }
+                .download-img-box img,
+                .box-android-img,
+                .box-ios-img {
+                    max-width: 100%;
+                    height: auto;
+                }
+                .container,
+                .container-div {
+                    max-width: 100%;
+                    box-sizing: border-box;
+                }
+            }
+            @media (max-width: 450px) {
+                .carousel-inner { height: 950px; }
+            }
+        </style>
+
+        <div class="open download-dropdown">
+            <div id="pc-download-dropdown" class="dropdown-menu download-dropdown-menu">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-7 col-md-5 col-mobile">
+                            <div class="device-label">Phones & Tablets </div>
+                        </div>
+                    </div>
+                    <div class="devices">
+                        <a class="download-btn android-img current" href="#" data-platform="android">
+                            Android <svg class="icon" aria-hidden="true"><use xlink:href="#icon-app-android"></use></svg>
+                        </a>
+                        <a class="download-btn ios-img" href="#" data-platform="ios">
+                            iOS <svg class="icon" aria-hidden="true"><use xlink:href="#icon-app-ios"></use></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--begin：banner android-->
+        <div id="myad" class="carousel slide" data-ride="carousel" data-interval="0" data-platform-panel="android">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="carousel-caption">
+                        <h1>Download WeCDN VPN for Android</h1>
+                        <div class="download-sub-title" style="margin-bottom: 0;">
+                            Give your phone the ultimate privacy shield with WeCDN VPN
+                        </div>
+                        <div class="text-center android-download-link">
+                            <a href="../../media/WeCDN_Android.apk" class="download-link-a btn">Download</a>
+                            <a class="google_play download-link-a"
+                                href="https://play.google.com/store/apps/details"
+                                target="_blank">
+                                <img style="width:24px;height:24px;" src="../../img/download-icon42b6.png" alt="">
+                                &nbsp;Get it on Google Play
+                            </a>
+                            <div>
+                                <img style="margin-top:27px;width:116px;height:116px" src="../../img/erweima.png"
+                                    alt="Android QR">
+                                <div style="color: #333333; margin-top: 12px; font-size: 1.5rem">Scan to download</div>
+                            </div>
+                        </div>
+                        <div class="free-trail text-center" style="margin-top: 5px;">Try VPN free for 3-day</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--end：banner android-->
+
+        <!--begin：banner ios-->
+        <div class="carousel slide" data-ride="carousel" data-interval="0" data-platform-panel="ios"
+            style="display:none;">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="carousel-caption">
+                        <h1>Download WeCDN VPN for iOS</h1>
+                        <div class="download-sub-title" style="margin-bottom: 0;">
+                            Give your phone the ultimate privacy shield with WeCDN VPN
+                        </div>
+                        <div class="text-center ios-download-link">
+                            <a href=""
+                                target="_blank" class="download-link-a btn">Download</a>
+                            <div>
+                                <img style="margin-top:27px;width:116px;height:116px" src="../../img/erweima.png"
+                                    alt="iOS QR">
+                                <div style="color: #333333;margin-top: 12px;font-size: 1.5rem">Scan to download</div>
+                            </div>
+                        </div>
+                        <div class="free-trail text-center" style="margin-top: 5px;">Try VPN free for 3-day</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--end：banner ios-->
+
+        <!-- android main -->
+        <div class="main" data-platform-panel="android">
+            <div style="width: 100%; background-color: #ffffff;">
+                <div class="container container-div why-wecdn">
+                    <div class="download-img-box">
+                        <div class="download-img-box-title">Digital anonymity engineered for your Android</div>
+                        <div class="flex-middle">
+                            <div class="col-lg-6">
+                                <img class="box-android-img" src="../../img/phone.jpg" alt="Android">
+                            </div>
+                            <div class="col-lg-6">
+                                <h3 class="download-img-box-h3">WeCDN VPN is the most trusted Android VPN</h3>
+                                <div class="download-img-box-mobile-desc">
+                                    Governments, advertisers, and hackers watch your every move online. Your privacy may already be exposed. WeCDN VPN encrypts your traffic so you leave no traces when connecting from Android — protected from snooping.
+                                </div>
+                                <h3 class="download-img-box-h3" style="margin-top: 50px;">Bypass geo-blocks and enjoy the entertainment you love</h3>
+                                <div class="download-img-box-mobile-desc">
+                                    Geo-restrictions are frustrating. Wherever you are, use WeCDN VPN to stream shows, unlock full Netflix catalogs, and video chat with friends. Privacy, security, and convenience in one easy app.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="get-it-btn"><a href="../../media/WeCDN_Android.apk" class="download-link-a btn">Get it now</a></div>
+                </div>
+            </div>
+
+            <div style="width: 100%; background-color: #F2F8FF;">
+                <div class="container container-div">
+                    <div class="row">
+                        <div class="col-lg-12 home-body-title">What do you get with WeCDN VPN on Android?</div>
+                    </div>
+                    <div class="row">
+                        <div class="row feature-item clearfix" style="margin-bottom: 80px">
+                            <div class="col-md-3 feature-list-left">
+                                <img src="../../img/icon_loca@2xd8d4.png" alt="">
+                                <div class="feature-list-content">
+                                    <h2>More VPN locations</h2>
+                                    <span>Connect to a huge network of 500+ servers in 30+ countries.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 feature-list-right">
+                                <img src="../../img/icon_ip@2x42b6.png" alt="">
+                                <div class="feature-list-content">
+                                    <h2>Dedicated IP</h2>
+                                    <span>Enjoy a private VPN connection on your terms.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 feature-list-left">
+                                <img src="../../img/icon_access@2x42b6.png" alt="">
+                                <div class="feature-list-content">
+                                    <h2>Enjoy unrestricted access</h2>
+                                    <span>Unlimited access to video, music, social media, and more, from anywhere in the world.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 feature-list-right">
+                                <img src="../../img/icon_censorship@2xd8d4.png" alt="">
+                                <div class="feature-list-content">
+                                    <h2>Bypass digital censorship</h2>
+                                    <span>Bypass geo-restrictions and digital censorship with our VPN service.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row feature-item clearfix">
+                            <div class="col-md-3 feature-list-left">
+                                <img src="../../img/icon_traffic@2x42b6.png" alt="">
+                                <div class="feature-list-content">
+                                    <h2>Unlimited bandwidth and traffic</h2>
+                                    <span>Download as much as you want — WeCDN VPN gives you unlimited bandwidth.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 feature-list-right">
+                                <img src="../../img/icon_connect@2xd8d4.png" alt="">
+                                <div class="feature-list-content">
+                                    <h2>One-tap connect</h2>
+                                    <span>Just one click to ensure security and privacy online. Enjoy the unblocked Internet.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 feature-list-left">
+                                <img src="../../img/icon_connections@2x42b6.png" alt="">
+                                <div class="feature-list-content">
+                                    <h2>Concurrent connections</h2>
+                                    <span>Install WeCDN VPN on all your devices and connect as many as you want.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 feature-list-right">
+                                <img src="../../img/icon_protocols@2xd8d4.png" alt="">
+                                <div class="feature-list-content">
+                                    <h2>Multiple VPN protocols</h2>
+                                    <span>WeCDN VPN supports UDP, TCP, Socks5 and more for different use cases.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ios main -->
+        <div class="main" data-platform-panel="ios" style="display:none;">
+            <div style="width: 100%; background-color: #ffffff;">
+                <div class="container container-div why-wecdn">
+                    <div class="download-img-box">
+                        <div class="download-img-box-title">Digital anonymity engineered for your iOS</div>
+                        <div class="flex-middle">
+                            <div class="col-lg-6">
+                                <img class="box-ios-img" src="../../img/ios.png" alt="iOS">
+                            </div>
+                            <div class="col-lg-6">
+                                <h3 class="download-img-box-h3">WeCDN VPN is the most trusted iOS VPN</h3>
+                                <div class="download-img-box-mobile-desc">
+                                    Governments, advertisers, and hackers watch your every move online. Your privacy may already be exposed. WeCDN VPN encrypts your traffic so you leave no traces when connecting from iOS — protected from snooping.
+                                </div>
+                                <h3 class="download-img-box-h3" style="margin-top: 50px;">Bypass geo-blocks and enjoy the entertainment you love</h3>
+                                <div class="download-img-box-mobile-desc">
+                                    Geo-restrictions are frustrating. Wherever you are, use WeCDN VPN to stream shows, unlock full Netflix catalogs, and video chat with friends. Privacy, security, and convenience in one easy app.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="get-it-btn">
+                        <a href=""
+                            target="_blank" class="download-link-a btn">Get it now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div style="width: 100%; background-color: #F2F8FF;">
+                <div class="container container-div">
+                    <div class="row">
+                        <div class="col-lg-12 home-body-title">What do you get with WeCDN VPN on iPhone/iPad?</div>
+                    </div>
+                    <div class="row">
+                        <div class="row feature-item clearfix" style="margin-bottom: 80px">
+                            <div class="col-md-3 feature-list-left">
+                                <img src="../../img/icon_loca@2xd8d4.png" alt="">
+                                <div class="feature-list-content">
+                                    <h2>More VPN locations</h2>
+                                    <span>Connect to a huge network of 500+ servers in 30+ countries.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 feature-list-right">
+                                <img src="../../img/icon_ip@2x42b6.png" alt="">
+                                <div class="feature-list-content">
+                                    <h2>Dedicated IP</h2>
+                                    <span>Enjoy a private VPN connection on your terms.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 feature-list-left">
+                                <img src="../../img/icon_access@2x42b6.png" alt="">
+                                <div class="feature-list-content">
+                                    <h2>Enjoy unrestricted access</h2>
+                                    <span>Unlimited access to video, music, social media, and more, from anywhere in the world.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 feature-list-right">
+                                <img src="../../img/icon_censorship@2xd8d4.png" alt="">
+                                <div class="feature-list-content">
+                                    <h2>Bypass digital censorship</h2>
+                                    <span>Bypass geo-restrictions and digital censorship with our VPN service.</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row feature-item clearfix">
+                            <div class="col-md-3 feature-list-left">
+                                <img src="../../img/icon_traffic@2x42b6.png" alt="">
+                                <div class="feature-list-content">
+                                    <h2>Unlimited bandwidth and traffic</h2>
+                                    <span>Download as much as you want — WeCDN VPN gives you unlimited bandwidth.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 feature-list-right">
+                                <img src="../../img/icon_connect@2xd8d4.png" alt="">
+                                <div class="feature-list-content">
+                                    <h2>One-tap connect</h2>
+                                    <span>Just one click to ensure security and privacy online. Enjoy the unblocked Internet.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 feature-list-left">
+                                <img src="../../img/icon_connections@2x42b6.png" alt="">
+                                <div class="feature-list-content">
+                                    <h2>Concurrent connections</h2>
+                                    <span>Install WeCDN VPN on all your devices and connect as many as you want.</span>
+                                </div>
+                            </div>
+                            <div class="col-md-3 feature-list-right">
+                                <img src="../../img/icon_protocols@2xd8d4.png" alt="">
+                                <div class="feature-list-content">
+                                    <h2>Multiple VPN protocols</h2>
+                                    <span>WeCDN VPN supports UDP, TCP, Socks5 and more for different use cases.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="row footer-main-row">
+                <div class="footer-main-left">
+                    <div class="footer-col">
+                        <ul class="list-group">
+                            <li class="list-group-item list-group-item-title">About WeCDN VPN</li>
+                            <li class="list-group-item list-group-item-content"><a href="./download.html">VPN Apps</a></li>
+                            <li class="list-group-item list-group-item-content"><a href="../cn/vpn_support.html">Help</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <ul class="list-group">
+                            <li class="list-group-item list-group-item-title">Languages</li>
+                            <li class="list-group-item list-group-item-content"><a href="../../index.html">简体中文</a></li>
+                            <li class="list-group-item list-group-item-content"><a href="./index.html">English</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-main-right">
+                    <div class="row">
+                        <div class="col-lg-12 col-md-12">
+                            <ul class="list-group follow-us-group">
+                                <li class="list-group-item list-group-item-title">
+                                    <img style="width: 109px;" src="../../img/bottom_logo@2x.png" alt="WeCDN VPN White Logo">
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-12 col-md-12">
+                            <div class="download-link-btn">
+                                <div class="app-store-link">
+                                    <img src="../../img/icon_ios@2x.png" alt="iOS AppStore">
+                                    <div>
+                                        <div class="app-store-text1">Download on the</div>
+                                        <div class="app-store-text2">App Store</div>
+                                    </div>
+                                </div>
+                                <div class="google-play-link">
+                                    <img src="../../img/icon_google@2x.png" alt="Android Google Play">
+                                    <div>
+                                        <div class="google-play-text1">Get it on</div>
+                                        <div class="google-play-text2">Google Play</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="height:0; border-top:1px solid rgba(173,192,217,1); margin-top: 20px;"></div>
+                <div class="row" style="margin-top: 30px;">
+                    <div class="col-lg-6" style="font-size: 1.2rem;color: #ADC0D9; line-height: 25px;">
+                        Copyright © 2016 - 2026, UDITech Limited All rights reserved.
+                    </div>
+                    <div class="col-lg-6 footer-pay">
+                        <svg class="icon"><use xlink:href="#icon-footer-unionpay"></use></svg>
+                        <svg class="icon"><use xlink:href="#icon-footer-visa"></use></svg>
+                        <svg class="icon"><use xlink:href="#icon-footer-mastercard"></use></svg>
+                        <svg class="icon"><use xlink:href="#icon-footer-jcb"></use></svg>
+                        <svg class="icon"><use xlink:href="#icon-footer-paypal"></use></svg>
+                        <svg class="icon"><use xlink:href="#icon-footer-bitcoin"></use></svg>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <div id="j-global-cookie-privacy-notice">
+        <span class="flex-text">This website uses cookies to improve your experience. To learn more about our cookie policy or to refuse cookies, please review our Privacy Policy.</span>
+        <span class="close-cookie-privacy-notice">Accept</span>
+    </div>
+
+    <div id="j-global-float-discount-notice">
+        <a href="./download.html"><img class="discount-notice-image" src="../../img/float-cn.png" alt="Discount" /></a>
+        <img class="close-discount-notice" src="../../img/close-float.png" alt="Close Notice" />
+    </div>
+
+    <script src="../../js/offline-common.js"></script>
+    <script src="../../js/download-platform.js"></script>
+</body>
+
+</html>

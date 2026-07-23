@@ -1,0 +1,121 @@
+nav>li {
+    position: relative;
+    display: block;
+}
+
+.navbar {
+    padding: 0;
+}
+
+.navbar .container {
+    height: 100%;
+    padding: 0;
+}
+
+.navbar .container:before {
+    display: none;
+}
+
+.navbar .container:after {
+    display: none;
+}
+
+.navbar-nav {
+    height: 100%;
+}
+
+.navbar-collapse {
+    height: 100%;
+    flex-grow: inherit;
+}
+
+/* 栅格系统改用了flex布局，没有了position属性，为了兼容以前依赖于position的代码，这里加上 */
+[class*="col-"] {
+    position: relative;
+    min-height: 1px;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+
+/* v5版本已删除show和hide类名，在这兼容已有代码里的类名 */
+.show {
+    display: block !important;
+}
+
+.hide {
+    display: none !important;
+}
+
+/* v5版本轮播图的item类名改为了carousel-item */
+.carousel-inner .carousel-item {
+    margin-top: 50px;
+    position: relative;
+}
+
+/* 兼容v5轮播底部指示器样式 */
+
+.img-responsive {
+    display: block;
+    max-width: 100%;
+}
+
+/* 兼容v5版本的a标签，v3是不带下划线的 */
+a {
+    text-decoration: none;
+}
+
+a:not([href]):not([class]), a:not([href]):not([class]):hover {
+    color: #4680ff;
+}
+
+@media (max-width: 992px) {
+    .carousel-inner .display-flex {
+        flex-direction: column;
+    }
+}
+
+@media (min-width: 1200px) {
+    .container {
+        width: 1170px;
+        max-width: 1170px;
+    }
+}
+
+@media (max-width: 767px) {
+    .container {
+        padding: 10px;
+    }
+}
+
+/* v5新增平滑滚动，我们不需要 */
+@media (prefers-reduced-motion: no-preference) {
+    :root {
+        scroll-behavior: unset;
+    }
+}
+
+.btn{
+    --bs-border-width: 0;
+}
+
+.banner-div > .container{
+    position: absolute;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+}
+
+hr{
+    margin: 20px auto 20px auto;
+    border: 0;
+    border-top: 1px solid #eee;
+    opacity: 1;
+}
+
+.btn:active{
+    box-shadow: inset 0px 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.dropdown-menu {
+    font-size: 14px;
+}
