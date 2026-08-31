@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>FocusBox — Support</title>
+<title>FocusSet — Support</title>
 <style>
   :root{--text:#1d1d1f;--muted:#6e6e73;--line:#d2d2d7;--bg:#fff;--accent:#0071e3}
   *{box-sizing:border-box}
@@ -31,7 +31,7 @@
 <div class="topbar"><div class="topbar-inner"><button class="lang-btn" id="toggle">中文 / EN</button></div></div>
 <div class="page">
   <div id="enPage">
-    <div class="title">FocusBox — Support</div>
+    <div class="title">FocusSet — Support</div>
     <div class="updated">Last updated: 2026-08-29</div>
       <div class="panel"><div class="section-title">Contact</div><p class="para">Email: <a href="mailto:wap666888999@gmail.com">wap666888999@gmail.com</a></p><p class="para">We usually reply within 1–2 business days.</p></div>
       <div class="panel"><div class="section-title">FAQ</div><div class="faq-item"><div class="q">Q: Do I need an account?</div><p class="para">A: No. The App has no account and no login. You set an unlock passcode on first launch.</p></div><div class="faq-item"><div class="q">Q: Where is my data stored?</div><p class="para">A: Everything stays locally on your device. The App makes no network requests at all. Note that these files live in the app documents directory, so they are included in your own iCloud or computer backups.</p></div><div class="faq-item"><div class="q">Q: I forgot my passcode.</div><p class="para">A: The passcode is stored only on your device. It cannot be recovered and we cannot reset it, so please keep it safe.</p></div><div class="faq-item"><div class="q">Q: How do I restrict an app?</div><p class="para">A: Open the Apps tab, tap the "+" tile to choose the apps you want to restrict (Screen Time permission is required), pick a restriction method, then turn on the App Restriction switch.</p></div><div class="faq-item"><div class="q">Q: What is the difference between the two restriction methods?</div><p class="para">A: "Lock apps" keeps the app icon on the Home Screen and shows the system restriction notice when you open it. "Hide apps" removes the icon from the Home Screen, App Library and search results. The two are mutually exclusive — only one is active at a time.</p></div><div class="faq-item"><div class="q">Q: How do I remove a restriction?</div><p class="para">A: Go back to the Apps tab and turn the App Restriction switch off. Icons are restored immediately.</p></div><div class="faq-item"><div class="q">Q: How do the profiles on the Permissions tab work?</div><p class="para">A: Tap "+" in the top right to create a profile (for example "Lending" or "Focus"), give it a name, colour and icon, then switch on the individual restrictions below. Several profiles can coexist, but only one can be active at a time — enabling one automatically disables the others.</p></div><div class="faq-item"><div class="q">Q: How do I undo the restrictions a profile applied?</div><p class="para">A: Turn that profile's switch off, or long-press its card to delete it — deleting a profile also lifts every restriction it applied.</p></div><div class="faq-item"><div class="q">Q: Why is the Screen Time permission required?</div><p class="para">A: Both app restrictions and permission profiles rely on the system Screen Time capability to take effect. We use it only to apply the restrictions you set yourself. We do not read your usage statistics and cannot monitor anyone else.</p></div><div class="faq-item"><div class="q">Q: Can I accidentally restrict this app itself?</div><p class="para">A: When you confirm your selection we do our best to remove this app automatically. To be safe, please do not tick this app in the picker — if its icon disappeared you would no longer be able to open it to lift the restriction.</p></div><div class="faq-item"><div class="q">Q: How do I change the app icon?</div><p class="para">A: Settings → Change Icon, then pick the icon you prefer.</p></div></div>
@@ -48,7 +48,7 @@
   const enPage=document.getElementById('enPage');
   const cnPage=document.getElementById('cnPage');
   let lang='en';
-  toggle.addEventListener('click',()=>{lang=lang==='en'?'cn':'en';enPage.style.display=lang==='en'?'block':'none';cnPage.style.display=lang==='cn'?'block':'none';document.title=lang==='en'?'FocusBox — Support':'专注盒 — 技术支持';document.documentElement.lang=lang==='en'?'en':'zh-Hans';});
+  toggle.addEventListener('click',()=>{lang=lang==='en'?'cn':'en';enPage.style.display=lang==='en'?'block':'none';cnPage.style.display=lang==='cn'?'block':'none';document.title=lang==='en'?'FocusSet — Support':'专注盒 — 技术支持';document.documentElement.lang=lang==='en'?'en':'zh-Hans';});
 </script>
 </body>
 </html>
